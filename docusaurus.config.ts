@@ -226,6 +226,7 @@ const config: Config = {
     },
   } satisfies Preset.ThemeConfig,
   plugins: [
+    './plugins/docsense.cjs',
     'docusaurus-plugin-sass',
     'docusaurus-plugin-generate-llms-txt',
     [
@@ -306,21 +307,6 @@ const config: Config = {
     //    sidebarPath: './sidebars.ts',
     //  }
     //],
-  ],
-  themes: [
-    [
-      '@easyops-cn/docusaurus-search-local',
-      /** @type {import("@easyops-cn/docusaurus-search-local").PluginOptions} */
-      ({
-        indexDocs: true,
-        indexBlog: false,
-        indexPages: true,
-        docsRouteBasePath: ["docs"],
-        hashed: true,
-        docsDir: ["docs"],
-        highlightSearchTermsOnTargetPage: true,
-      }),
-    ],
   ],
   headTags: [
     {

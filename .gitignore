@@ -21,3 +21,6 @@ yarn-debug.log*
 yarn-error.log*
 workers/showcase-submission/.yarn/install-state.gz
 .yarn/install-state.gz
+
+# Generated DocSense search indexes
+/static/docsense/
